@@ -1,0 +1,48 @@
+<div class="container mt-4">
+
+  <h2>Cadastrar Carro</h2>
+
+  <form [formGroup]="formulario" (ngSubmit)="salvar()">
+
+    <div class="mb-3">
+      <label>Placa</label>
+      <input type="text" class="form-control" formControlName="placa">
+    </div>
+
+    <div class="mb-3">
+      <label>Marca</label>
+      <input type="text" class="form-control" formControlName="marca">
+    </div>
+
+    <div class="mb-3">
+      <label>Modelo</label>
+      <input type="text" class="form-control" formControlName="modelo">
+    </div>
+
+    <div class="mb-3">
+      <label>Ano</label>
+      <input type="number" class="form-control" formControlName="ano">
+    </div>
+
+    <div class="mb-3">
+      <label>Preço</label>
+      <input type="number" class="form-control" formControlName="preco">
+    </div>
+
+    <div class="mb-3">
+      <label>Cor</label>
+      <input type="text" class="form-control" formControlName="cor">
+    </div>
+
+    <div class="mb-3">
+      <label>Quilometragem</label>
+      <input type="number" class="form-control" formControlName="quilometragem">
+    </div>
+
+    <button class="btn btn-success">
+      Salvar
+    </button>
+
+  </form>
+
+</div>
